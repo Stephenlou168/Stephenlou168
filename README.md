@@ -4,34 +4,62 @@ Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-078594
 Embedded System Engineer
 ------------------------
 
-I am an enthusiastic ICT Engineer with a strong interest in embedded electronic systems, focusing on both hardware and firmware co-design. My passion lies in the IoT domain, where I enjoy designing controllers and integrating them with cloud platforms for monitoring and control. I love solving real-world challenges and optimizing device performance. I am currently expanding my knowledge in Machine Learning, with the goal of integrating Embedded AI into IoT systems. My long-term ambition is to build smarter, more autonomous embedded solutions that bridge intelligence and connectivity.
+I am an enthusiastic ICT Engineer with a strong interest in embedded systems, particularly hardware and firmware co-design. Passionate about IoT, I enjoy developing embedded controllers and integrating them with cloud platforms for remote monitoring and control.
+
+I am driven by solving real-world engineering challenges, improving system performance, and developing reliable solutions. Alongside my embedded systems background, I am continuously expanding my knowledge of cybersecurity and machine learning, with a particular interest in integrating security mechanisms into IoT and embedded systems.
+
+My long-term ambition is to develop intelligent, secure, and autonomous embedded solutions that bridge hardware, software, and connectivity.
 
 * 🌍  I'm based in Toulouse, France
 * ✉️  You can contact me at [louyoufuk128@gmail.com](mailto:louyoufuk128@gmail.com) or my School Email [youfuk.lou@etu.inp-n7.fr](mailto:youfuk.lou@etu.inp-n7.fr)
-* 🧠  I'm currently persueing master degree in Embedded System Communication field where I continue to expand my knowledge in Machine Learning and Artificial Intelligence domain. My objective is to become an expert in Embedded AI within the IoT sector, enabling me to develop systems that are more adaptive, intelligent, and capable of making smarter real-time decisions.
+* 🎓 Master's graduate in Electronic Systems for Embedded Communication and Applications from Toulouse INP – ENSEEIHT, France.
 
-## Skills & Experties
-### Programming
-- **Languages:** C, C++, Python, MATLAB, VHDL, JavaScript, HTML/CSS
-- **Frameworks & Tools:** Qt, ESP-IDF, STM32Cube, ZephyrOS
-- **Operating System:** Window, Linux
-### Hardware and Embedded Processor
-- **Microcontrollers:** STM32, ESP32, nRF52, Raspberry Pi, PSoC
-- **FPGA Development:** Xilinx Vivado, Intel, Quartus, Zynq
-- **Electronics Design:** KiCad, LTSpice, ADS, ANSYS
-- **PCB Design:** Schematic & board layout for embedded hardware
-### Communications Protocols
-- **Serial:** Uart, I²C, SPI, Ethernet, Modbus
-- **Wireless:** Wi-Fi, BLE, LoRaWAN, NFC, XBEE
-### Cloud Platforms
-- AWS
-- Firebase
-- MQTT / REST API
-- Postman (API testing)
-- Thingsboard
-### Operating Systems
-- Window
-- Linux
+### Embedded Systems & Firmware Development
+
+- **Programming Languages:** Embedded C, C/C++, Python, Bash, MATLAB
+- **Development Approaches:** Bare-Metal Programming, RTOS-Based Development
+- **Microcontroller Platforms:** STM32 (ARM Cortex-M), ESP32, nRF52, PSoC
+- **Real-Time Operating Systems:** FreeRTOS, Zephyr RTOS
+- **Development Frameworks:** ESP-IDF, STM32CubeIDE, Qt Framework
+
+### Networking & Communication
+
+- **Hardware Interfaces:** UART, SPI, I²C, Ethernet, Modbus
+- **Wireless Technologies:** Wi-Fi, UWB, BLE, LoRaWAN, XBee, RFID, NFC
+- **Network Protocols:** TCP/IP, UDP, MQTT, HTTP/REST API
+
+### Cybersecurity & Embedded Security
+
+- **Cryptography:** Symmetric & Asymmetric Cryptography
+- **Hardware Security:** Secure Elements, Hardware-Based Security
+- **Network Security:** TLS, Wireless Protocol Security (MAC/PHY Layers)
+- **Security Assessment:** Vulnerability Assessment, MITM, Replay & Relay Attack Analysis
+
+### Hardware & Electronics Design
+
+- **Embedded Platforms:** Raspberry Pi, Zynq
+- **FPGA Development:** Xilinx Vivado, Intel Quartus, VHDL
+- **Electronics Design:** KiCad, LTspice, ADS, ANSYS
+- **PCB Design:** Schematic Analysis, PCB Layout
+
+### IoT & Cloud Integration
+
+- **Cloud Platforms:** AWS, Firebase
+- **IoT Platforms:** ThingsBoard
+- **API Development & Testing:** REST API, Postman
+- **Device Connectivity:** Cloud-to-Device Communication, Remote Monitoring & Control
+
+### Development Tools & Operating Systems
+
+- **Development Tools:** Git, GitHub, MATLAB
+- **Operating Systems:** Linux, Windows
+
+
+### Languages
+- Khmer (Native)
+- English
+- Chinese
+- French
 
 ### Socials
 
