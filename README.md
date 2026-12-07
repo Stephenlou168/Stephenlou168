@@ -53,6 +53,7 @@ My long-term ambition is to develop intelligent, secure, and autonomous embedded
 
 - **Development Tools:** Git, GitHub, MATLAB
 - **Operating Systems:** Linux, Windows
+- **Networking Tools:** Cisco Packet Tracer, Wireshark
 
 
 ### Languages
