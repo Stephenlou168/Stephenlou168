@@ -39,7 +39,7 @@ My long-term ambition is to develop intelligent, secure, and autonomous embedded
 
 - **Embedded Platforms:** Raspberry Pi, Zynq
 - **FPGA Development:** Xilinx Vivado, Intel Quartus, VHDL
-- **Electronics Design:** KiCad, LTspice, ADS, ANSYS
+- **Electronics Design:** KiCad, LTspice, ADS, ANSYS, HFSS
 - **PCB Design:** Schematic Analysis, PCB Layout
 
 ### IoT & Cloud Integration
@@ -54,7 +54,6 @@ My long-term ambition is to develop intelligent, secure, and autonomous embedded
 - **Development Tools:** Git, GitHub, MATLAB
 - **Operating Systems:** Linux, Windows
 - **Networking Tools:** Cisco Packet Tracer, Wireshark
-
 
 ### Languages
 - Khmer (Native)
