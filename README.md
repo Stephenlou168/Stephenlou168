@@ -1,10 +1,12 @@
-Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="28" alt="waving hand"/> It's YouFuk.
-===================================================================================================================================
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1200&color=2F81F7&center=true&vCenter=true&width=520&lines=Hi+there!+I'm+YouFuk+%F0%9F%91%8B" alt="Typing SVG"/>
+</h1>
+
 
 Embedded System Engineer
 ------------------------
 
-I am an enthusiastic ICT Engineer with a strong interest in embedded systems, particularly hardware and firmware co-design. Passionate about IoT, I enjoy developing embedded controllers and integrating them with cloud platforms for remote monitoring and control.
+I am an enthusiastic ICT Engineer with a strong interest in embedded systems, particularly hardware and firmware co-design. Passionate about complex IoT, I enjoy developing embedded system and integrating them with cloud platforms for remote monitoring and control.
 
 I am driven by solving real-world engineering challenges, improving system performance, and developing reliable solutions. Alongside my embedded systems background, I am continuously expanding my knowledge of cybersecurity and machine learning, with a particular interest in integrating security mechanisms into IoT and embedded systems.
 
@@ -16,11 +18,11 @@ My long-term ambition is to develop intelligent, secure, and autonomous embedded
 
 ### Embedded Systems & Firmware Development
 
-- **Programming Languages:** Embedded C, C/C++, Python, Bash, MATLAB
-- **Development Approaches:** Bare-Metal Programming, RTOS-Based Development
+- **Programming Languages:** Embedded C, C/C++, Python, Bash, Microsoft SQL, MATLAB, VHDL
+- **Development Approaches:** Bare-Metal, RTOS-Based Development
 - **Microcontroller Platforms:** STM32 (ARM Cortex-M), ESP32, nRF52, PSoC
 - **Real-Time Operating Systems:** FreeRTOS, Zephyr RTOS
-- **Development Frameworks:** ESP-IDF, STM32CubeIDE, Qt Framework
+- **Development Frameworks:** Zephyr, ESP-IDF, STM32CubeIDE, Qt Framework
 
 ### Networking & Communication
 
@@ -37,9 +39,9 @@ My long-term ambition is to develop intelligent, secure, and autonomous embedded
 
 ### Hardware & Electronics Design
 
-- **Embedded Platforms:** Raspberry Pi, Zynq
-- **FPGA Development:** Xilinx Vivado, Intel Quartus, VHDL
-- **Electronics Design:** KiCad, LTspice, ADS, ANSYS, HFSS
+- **Embedded Platforms:** Raspberry Pi, Xilinx Zynq
+- **FPGA Development:** AMD Vivado, Intel Quartus
+- **Electronics Design:** KiCad, LTspice, Cadense, ADS, HFSS
 - **PCB Design:** Schematic Analysis, PCB Layout
 
 ### IoT & Cloud Integration
@@ -63,9 +65,10 @@ My long-term ambition is to develop intelligent, secure, and autonomous embedded
 
 ### Socials
 
-<p align="left">
-<a href="https://www.github.com/Stephenlou168" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture>
-</a><a href="https://www.linkedin.com/in/louyoufuk/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture>
-</a>
+<div align="left">
 
-</p>
+<a href="https://www.github.com/Stephenlou168"><img src="https://skillicons.dev/icons?i=github" height="32"/></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/louyoufuk/"><img src="https://skillicons.dev/icons?i=linkedin" height="32"/></a>
+
+</div>
